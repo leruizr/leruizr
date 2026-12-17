@@ -108,6 +108,6 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 
 <div align="center">
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leruizr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leruizr&layout=compact&theme=tokyonight&hide_border=true&exclude_repo=terminal_transportes,impulsa_local,proyecto_terminal_transportes,desarrollo_web_fase_uno,fundacionaveslibres,banderashtmlycss,ciclosycondicionalesjavascript,storeangular,bases_front,ChocoSalud,tiendamovilesdos,javafirststeps,DatosPrimitivos,jpaproyecto,curso-testing-java,curso-testing-java-peliculas-test-negocio,curso-mongo-platzi,gamespython,Tarea3_Luis_Ruiz,Tarea4_Luis_Ruiz,cursor_swarm&langs_count=6" alt="Most Used Languages" />
 
 </div>
