@@ -1,104 +1,90 @@
-# 👋 Hello! I'm Luis Enrique Ruiz Restrepo
+# Luis Enrique Ruiz Restrepo
 
-<div align="center">
-  
-  ### 🚀 Junior Software Developer | Passionate about Technology Innovation
-  
-  
-  📍 **Colombia** | 💼 **Junior Software Developer at Melborp**
-  
-</div>
+**Process Automation · AI Integration · APIs, CRM & ERP** · Medellín, Colombia
 
----
+I connect the systems a company already runs — ERPs, CRMs, databases, messaging platforms — and remove the manual work in between. A sales record that used to be copied by hand becomes a webhook; a report that took a morning becomes a scheduled workflow. Most of it runs on **n8n**, Python and language models.
 
-## 🎯 About Me
-
-🔥 Junior software developer passionate about creating innovative and scalable solutions. Currently part of the **Melborp** team, where I contribute to developing robust applications while continuing to expand my knowledge in cloud technologies.
-
-- 💻 **Current Role:** Junior Software Developer at **Melborp**
-- 🌱 **Learning:** Google Cloud Platform & Cloud Architectures
-- 🔍 **Looking for:** Opportunities to collaborate on open source projects
-- 🎯 **Goal:** Specialize in full-stack development and cloud computing
-- ⚡ **Fun fact:** I love automating processes with n8n
+- 🔭 **Currently:** Technology Projects Lead at Amolca
+- ⚙️ **Day to day:** n8n workflows, REST API & webhook integrations, CRM development, LLM orchestration
+- 🎓 **Studying:** Software Development Technology — UNAD (93% completed, thesis approved)
+- 📜 **Certified in:** n8n Level 1, Claude Code in Action & Agent Skills (Anthropic), Python Essentials 1–2 (Cisco), AI Software Engineer (Platzi)
 
 ---
 
-## 🛠️ Tech Stack
+## Automation & AI
 
-### 💻 Programming Languages
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/n8n/n8n-original.svg" alt="n8n" width="55" height="55"/>
+</p>
+
+`n8n` · `Claude API` · `Claude Skills` · `MCP` · `LangChain` · `RAG` · `Prompt Engineering` · `Webhooks` · `REST APIs`
+
+Integrations I have built against: **WhatsApp Business API (YCloud)**, **Asana**, **Google Workspace**, **HGI ERP (SQL Server)**.
+
+## Languages & frameworks
+
+<p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="45" height="45"/>
 </p>
 
-### 🗄️ Databases
+## Data
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="45" height="45"/>
 </p>
 
-### ☁️ Cloud & DevOps
+## Platform & tooling
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" alt="Vercel" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
 </p>
 
+## Working knowledge
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" width="40" height="40"/>
+</p>
+
+Google Cloud and Angular come from certifications and study projects rather than production work — I can read and follow them, not claim depth.
 
 ---
 
-## 📊 GitHub Statistics
+## Selected work
+
+| Project | What it is |
+|---|---|
+| [**RutaSegura**](https://github.com/leruizr/RutaSegura) | Degree thesis project — UNAD · Java |
+| [**pipelinerag**](https://github.com/leruizr/pipelinerag) | RAG pipeline experiments with LlamaCloud · Python |
+| [**BuildingClaudeApi**](https://github.com/leruizr/BuildingClaudeApi) | Building with the Claude API · Jupyter |
+| [**curso-agentes-langgraph**](https://github.com/leruizr/curso-agentes-langgraph) | AI agents with LangGraph · Jupyter |
+| [**InformationGatherer**](https://github.com/leruizr/InformationGatherer) | NewsAPI consumer for topic monitoring · Python |
+| [**security_solution**](https://github.com/leruizr/security_solution) | Kenworth challenge solution · JavaScript |
+
+---
+
+## Stats
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=leruizr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=leruizr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leruizr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</div>
-
-### 📈 Detailed Metrics
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leruizr&theme=tokyonight" alt="Profile Details" />
-</div>
-
-<div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=leruizr&theme=tokyonight" alt="Repos per Language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leruizr&theme=tokyonight" alt="Most Commit Language" />
-</div>
-
-<div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=leruizr&theme=tokyonight" alt="Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=leruizr&theme=tokyonight&utcOffset=8" alt="Productive Time" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leruizr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 </div>
 
 ---
 
-## 🤝 Connect with Me
+## Contact
 
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leruizres1986)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leruizr)
-  
-</div>
-
----
-
-<div align="center">
-  
-  ### 💡 "The best way to predict the future is to invent it" - Alan Kay
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=leruizr&label=Profile+Views&color=36BCF7&style=flat)
-  
-  ⭐ **Don't forget to star the repositories you like!** ⭐
-  
-</div>
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisenriqueruizrestrepo)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leruizres1986@gmail.com)
