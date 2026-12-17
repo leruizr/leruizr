@@ -108,7 +108,7 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=leruizr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=leruizr&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leruizr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 </div>
