@@ -40,7 +40,7 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 
 </div>
 
-> **Integrated against:** WhatsApp Business API (YCloud) · Asana · Google Workspace · HGI ERP (SQL Server)
+> **Integrated against:** WhatsApp Business API (YCloud) · Asana · Google Workspace · HGI ERP
 
 ## 💻 Languages & Frameworks
 
