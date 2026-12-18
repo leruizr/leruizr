@@ -36,7 +36,6 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 
 </div>
@@ -49,7 +48,6 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -62,7 +60,6 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
@@ -85,11 +82,10 @@ certified: n8n Lv1 · Claude Code in Action & Agent Skills (Anthropic) · Python
 <div align="center">
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-5F6368?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-5F6368?style=for-the-badge&logo=angular&logoColor=white)
 
 </div>
 
-<div align="center"><sub>From certifications and study projects rather than production work — I can read and follow them, not claim depth.</sub></div>
+<div align="center"><sub>From certifications and study projects rather than production work — I can read and follow it, not claim depth.</sub></div>
 
 ---
 
